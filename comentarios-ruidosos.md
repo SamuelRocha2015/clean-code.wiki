@@ -135,9 +135,26 @@ Garanta que seu comentário é curto, direto, claro e realmente necessário.
 ### Conexão não óbvias
 
 Garanta que seu comentário deixa claro o que aquele trecho de código faz.
-Há comentários que não são claros e precisa de uma explicação do comentário
+Há comentários que não deixam claros o que o código faz, ou não está bem relacionado com o código. 
 
 
 ### Cabeçalhos de métodos
-Métodos 
 
+Métodos pequenos não precisam de muita descrição. Um bom nome para um método pequeno que faz só uma coisa é muito melhor do que usar um cabeçalho de comentário.
+
+    /** 
+     *
+     * Soma
+     *
+     * @param num1  the num1
+     * @param num2  the num2
+     * @return int
+     */
+    public int soma(int num1, int num2) { 
+
+
+### Javadocs em códigos não públicos
+
+Os javadocs podem ser úteis para APIs públicas. Mas para códigos que não se destinam ao consumo público eles podem ser um grande problema. 
+
+Na maioria dos casos, gerar e manter javadocs não é um trabalho fácil, além disso, não agrega valor ao cliente e raramente alguém vai ler essa documentação, em outras palavras, esse javadoc vai virar sujeira e distração.
