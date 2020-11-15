@@ -35,12 +35,14 @@ Percebeu os erros?
 
 Veja o exemplo abaixo:
 
-        //verifica se o perfil tem a permissão do tipo ADM
-        if(profile.getPermissions().contains("ADM")) 
-        
+    // Verifica se o funcionário é elegível para todos os benefícios
+    if ((employee.flags && HOURLY_FLAG) && (employee.age > 65))
+    
+            
+
 O programador poderia apenas ter usado uma variável ou método:
 
-        if(isAdm(profile)){
+    if (employee.isEligibleForFullBenefits())
 
 ### Marcadores de posição
 
@@ -123,5 +125,19 @@ Veja o exemplo:
 
 Garanta que o comentário que você vai escrever está perto do código que ele descreve.
 
+### Informações excessivas
 
+Não coloque discussões, dados históricos ou descrições irrelevantes em seus comentários.
+
+Garanta que seu comentário é curto, direto, claro e realmente necessário.
+
+
+### Conexão não óbvias
+
+Garanta que seu comentário deixa claro o que aquele trecho de código faz.
+Há comentários que não são claros e precisa de uma explicação do comentário
+
+
+### Cabeçalhos de métodos
+Métodos 
 
