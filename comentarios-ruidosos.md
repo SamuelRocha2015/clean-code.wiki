@@ -1,3 +1,126 @@
+# Comentários
+
+Ao fazer uso de comentários, estamos tentando compensar o fracasso que tivemos em nos expressar no código.
+
+## Comentários compensam um código ruim
+
+Quando construímos uma lógica bagunçada em que precisa ser explicada através de comentário é melhor limpá-la
+
+Exemplo:
+
+    //Verifica se o usuário tem todos os acessos
+    if(user.flags.equals(ACCESS_FLAG) &&  user.isActive)
+
+ou isso:
+
+    if(user.isAccess)
+
+## Comentários bons
+
+Alguns comentários são benéficos e necessários, mas precisamos lembrar que o melhor comentário é aquele em que o desenvolvedor arrumou uma forma de não escrevê-lo.
+
+## Comentários legais
+
+Padrões de programação corporativa nos levam a necessidade de certos comentários por questões legais.
+
+Exemplo:
+
+    //Direitos autorais(C) 2019,2020
+    //Todos os direitos reservados
+    //Distribuido sob termos da licença
+
+## Comentários informativos
+
+Dependendo do cenário, às vezes é prático colocarmos comentários para explicarmos informações básicas.
+
+Exemplo:
+
+    //Retorna uma instância do Responder sendo testado.
+    protected abstract Responder responderInstance()
+
+Mesmo assim ficaria, uma solução melhor seria o nome do método transmitir o seu comportamento.
+
+## Explicação da intenção
+
+Algumas vezes os comentários vão além de expressar as informações de implementação, eles podem servir para justificar a intenção.
+
+Exemplo:
+
+    //Essa foi a única forma de verificar se os últimos 1000
+    //acessos do usuário específico tiveram sucesso
+    for(int i = 0; i<1000; i++);    
+
+## Esclarecimento
+
+Algumas vezes é válido traduzir o significado de alguns parâmetros ou valores retornados, principalmente se fizer parte de alguma biblioteca padrão ou código que não se possa modificar
+
+Exemplo:
+
+    if(name.compareTo(user.getName()) == 0) //name == user.getName()
+
+## Alerta sobre concequências
+
+Podemos alertar outros desenvolvedores sobre certas consequências implementadas.
+
+Exemplo:
+    
+    //Não executar teste a menos que tenha tempo disponível
+    
+Provavelmente há melhores opções do que a esse comentário, o jUnit4 nos traz a annotation @Ignore com uma string,o jUnit5 com o @DisplayName também passando uma string, seriam boas escolhas dependendo da situação, mas o comentário do exemplo acima
+é uma solução efetiva para o cenário proposto e evitará equívocos em prol da eficiência.
+
+## Comentário TODO
+
+Comentário TODOs muitas vezes é uma ótima escolha para tarefas que os desenvolvedores acham que devem ser implementadas ou melhor desenvolvidas.
+
+Exemplo:
+
+    //TODO Refatorar método com base nos novos padrões de desenvolvimento
+
+## Destaque
+
+Comentários podem ser usados para algum comportamento importante que pareça irrelevante.
+
+Exemplo:
+
+    Stream<Card> cards = user.getCards().stream()
+            .filter(card -> card.getType().equals("Payment"));
+    //a função filter é importante para extrair apenas o cartão para o timo de pagamento correto
+
+## Javadocs em APIs públicas
+
+Os javadocs em APIs públicas nos ajuda no seu entendimento e fluxos. Se estiver criando uma API considere escrever um bom javadoc para ela, mas lembre das outras dicas desse capítulo e tomar cuidado com comentários ruins ou não atualizados.
+
+## Comentários ruins
+
+A grande maioria dos comentários são comentários ruins, normalmente usados como justificativa para falta de decisão e de clareza ao código.
+
+# Murmúrio
+
+Evite comentários que só você possa interpretá-lo, para que o próximo desenvolvedor não precise percorrer a lógica implementada para entender o seu comentário.
+
+## Comentários Redundantes
+
+Comentários em métodos simples, de entendimento rápido ou bem nomeadas, se tornam redundantes e não justificados.
+
+Exemplo:
+
+    //Verifica se o usuário é maior de idade
+    public Boolean checkAgeLimit()
+
+## Comentários enganadores
+
+Devemos ter cuidado com as afirmações a serem passadas no comentário assim como a atualização da mesma, para sempre serem precisos e não redundantes.
+
+## Comentários Imperativos
+
+É errôneo afirmar que todo método precisa de um Javadoc ou toda variável um comentário, isso pode embaralhar o código e com o tempo correr o risco de passar informações falsas e 
+mentirosas, por tanto, se torna necessário analisar cada caso.
+
+## Comentários longos
+
+Após editar um módulo, alguns desenvolvedores optam por apontar essa modificação em comentários em seu início, o que é uma prática ruim, pois com o tempo os comentários se transformam em um amontoado de textos, e boa parte dele não condizente com o sistema atual. Hoje em dia temos as ferramentas de versionamento que nos ajudam a evitar esse cenário.
+
 ## Comentários ruidosos
 
 São comentários que dizem o óbvio e não fornecem informações importantes.
