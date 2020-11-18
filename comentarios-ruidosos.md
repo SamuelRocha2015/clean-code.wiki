@@ -4,7 +4,7 @@ Ao fazer uso de comentários, estamos tentando compensar o fracasso que tivemos 
 
 ## Comentários compensam um código ruim
 
-Quando construímos uma lógica bagunçada em que precisa ser explicada através de comentário é melhor limpá-la
+Quando construímos uma código bagunçado em que precisa ser explicada através de comentário é melhor limpar o seu código.
 
 Exemplo:
 
@@ -95,7 +95,7 @@ Os javadocs em APIs públicas nos ajuda no seu entendimento e fluxos. Se estiver
 
 A grande maioria dos comentários são comentários ruins, normalmente usados como justificativa para falta de decisão e de clareza ao código.
 
-# Murmúrio
+## Murmúrio
 
 Evite comentários que só você possa interpretá-lo, para que o próximo desenvolvedor não precise percorrer a lógica implementada para entender o seu comentário.
 
@@ -114,7 +114,7 @@ Devemos ter cuidado com as afirmações a serem passadas no comentário assim co
 
 ## Comentários Imperativos
 
-É errôneo afirmar que todo método precisa de um Javadoc ou toda variável um comentário, isso pode embaralhar o código e com o tempo correr o risco de passar informações falsas e 
+É errado afirmar que todo método precisa de um Javadoc ou toda variável um comentário, isso pode embaralhar o código e com o tempo correr o risco de passar informações falsas e 
 mentirosas, por tanto, se torna necessário analisar cada caso.
 
 ## Comentários longos
