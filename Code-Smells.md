@@ -21,4 +21,4 @@ Para facilitar o entendimento, a lista está dividida em seções:
 * [Geral](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Geral))
 * [Java](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Java))
 * [Nomes](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Nomes))
-* Testes
+* [Testes](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Testes))
