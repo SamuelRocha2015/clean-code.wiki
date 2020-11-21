@@ -15,7 +15,7 @@ Este artigo tem como objetivo:
 * Servir como guia de referência para as práticas de clean code
 
 Para facilitar o entendimento, a lista está dividida em seções: 
-* Comentários
+* [Comentários](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Coment%C3%A1rios))
 * Environment 
 * Funções
 * Geral
