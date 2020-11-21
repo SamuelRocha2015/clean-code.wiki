@@ -19,6 +19,6 @@ Para facilitar o entendimento, a lista está dividida em seções:
 * [Environment](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Environment))
 * [Métodos](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(M%C3%A9todos))
 * [Geral](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Geral))
-* Java
+* [Java](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Java))
 * Nomes
 * Testes
