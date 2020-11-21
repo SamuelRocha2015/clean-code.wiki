@@ -17,7 +17,7 @@ Este artigo tem como objetivo:
 Para facilitar o entendimento, a lista está dividida em seções: 
 * [Comentários](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Coment%C3%A1rios))
 * [Environment](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(Environment))
-* Métodos
+* [Métodos](https://github.com/SamuelRocha2015/clean-code/wiki/Code-Smells-(M%C3%A9todos))
 * Geral
 * Java
 * Nomes
