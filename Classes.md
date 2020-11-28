@@ -60,8 +60,8 @@ Separar métodos grandes em pequenas normalmente nos possibilita a criação de 
 
 O Princípio da Injeção de Dependência diz que nossas classes devem depender de abstrações e não de classes concretas.
 Com o desenvolvimento OO aprendemos que existem classes concretas que contém implementações e classes abstratas que representam um conceito.
-Dependência sobre classes concretas podem impactar no comportamento da classe em seus testes, já que classes concretas são passíveis a mudanças.
-Podemos criar interfaces ou classes abstratas, que representam apenas um conceito para diminuir esse impacto.
+
+Dependência sobre classes concretas podem impactar no comportamento da classe em seus testes, já que classes concretas são passíveis a mudanças. Podemos criar interfaces ou classes abstratas, que representam apenas um conceito para diminuir esse impacto.
 
 
 
