@@ -42,8 +42,6 @@ Se ao definir a função de uma classe aparecer uma dessas palavras, a classe pr
 ## Princípio da responsabilidade única (SRP)
 
 O Princípio da responsabilidade única afirma que uma classe deve ter só um motivo para mudar, ou seja, uma única responsabilidade.
-Este conceito é um dos principais do desenvolvimento OO, e o mais ignorado por desenvolvedores que temem muitas classes em suas aplicações,
-mas um sistemas com classes pequenas não é tão grande ou complexo de entender do que pequenas classes grandes.
 
 ## Coesão
 
@@ -55,13 +53,6 @@ Nesse caso é preciso tentar separar os métodos em uma ou duas classes para que
 
 Quando uma classe perder a coesão, crie outra!
 Separar métodos grandes em pequenas normalmente nos possibilita a criação de outras classes, isso nos dá uma melhor organização e estrutura.
-
-## Princípio da Injeção de Dependência (DIP)
-
-O Princípio da Injeção de Dependência diz que nossas classes devem depender de abstrações e não de classes concretas.
-Com o desenvolvimento OO aprendemos que existem classes concretas que contém implementações e classes abstratas que representam um conceito.
-
-Dependência sobre classes concretas podem impactar no comportamento da classe em seus testes, já que classes concretas são passíveis a mudanças. Podemos criar interfaces ou classes abstratas, que representam apenas um conceito para diminuir esse impacto.
 
 
 
