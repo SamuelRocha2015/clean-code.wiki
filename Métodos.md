@@ -9,3 +9,10 @@ Se o método é responsável por calcular um valor, ele deve fazer apenas isso, 
 public double generateTotalValue(double cartValue, double discount) {
        return cartValue - discount;
 }
+
+Exemplo:
+
+    //Verifica se o usuário tem todos os acessos
+    if(user.flags.equals(ACCESS_FLAG) &&  user.isActive)
+
+ou isso:
