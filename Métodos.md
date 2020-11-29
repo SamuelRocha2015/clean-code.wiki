@@ -35,7 +35,7 @@ Exemplo:
     
     public generateRandomAlphabeticText(int leftLimit, int rightLimit, int targetStringLength) {
        Random random = new Random();
-       return random.ints(leftLimit, rightLimit + 1).limit(targetStringLength).collect(StringBuilder::new, StringBuilder::appendCodePoint, 
-              StringBuilder::append).toString();
+       return random.ints(leftLimit, rightLimit + 1).limit(targetStringLength).collect(StringBuilder::new, 
+              StringBuilder::appendCodePoint, StringBuilder::append).toString();
     }
 
