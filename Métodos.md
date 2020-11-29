@@ -6,6 +6,6 @@ Métodos devem ser pequenos e de fácil entendimento. Normalmente um método dev
 
 Se o método é responsável por calcular um valor, ele deve fazer apenas isso, a separação de responsabilidade deve ser aplicada e levada ao pé da letra.
 
-`public double generateTotalValue(double cartValue, double discount) {`
-       `return cartValue - discount;`
-`}`
+public double generateTotalValue(double cartValue, double discount) {
+       return cartValue - discount;
+}
