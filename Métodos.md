@@ -4,7 +4,7 @@ Métodos devem ser pequenos e de fácil entendimento. Normalmente um método dev
 
 ## Blocos e Endentação
 
-Blocos dentro de instruções if, else, while e outros devem ter apenas uma linha, sendo assim seu nível de endentação deve ser de no máximo um ou dois. Isso é claro facilita a leitura e compreensão dos métodos. 
+Blocos dentro de instruções `if, else, while` e outros devem ter apenas uma linha, sendo assim seu nível de endentação deve ser de no máximo um ou dois. Isso é claro facilita a leitura e compreensão dos métodos. 
 
 ## Devem fazer apenas uma coisa
 
@@ -16,4 +16,3 @@ Exemplo:
            return cartValue - discount
     }
 
-a
