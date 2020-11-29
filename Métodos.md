@@ -30,10 +30,10 @@ Exemplo:
          int leftLimit = 97; // letter 'a'
          int rightLimit = 122; // letter 'z'
          int targetStringLength = 10;
-         return generateAplha
+         return generateRandomAlphabeticText(leftLimit, rightLimit, targetStringLength);
     }
     
-    public generateRandomAlphabeticText(int leftLimit, int rightLimit, int targetStringLength) {
+    public String generateRandomAlphabeticText(int leftLimit, int rightLimit, int targetStringLength) {
        Random random = new Random();
        return random.ints(leftLimit, rightLimit + 1).limit(targetStringLength).collect(StringBuilder::new, 
               StringBuilder::appendCodePoint, StringBuilder::append).toString();
