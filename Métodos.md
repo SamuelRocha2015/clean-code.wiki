@@ -27,8 +27,8 @@ O código é um texto e deve ser lido como tal, quando pegamos um código para l
 Exemplo:
 
     public String generateText() {
-         int leftLimit = 97; // letter 'a'
-         int rightLimit = 122; // letter 'z'
+         int leftLimit = 97;
+         int rightLimit = 122;
          int targetStringLength = 10;
          return generateRandomAlphabeticText(leftLimit, rightLimit, targetStringLength);
     }
