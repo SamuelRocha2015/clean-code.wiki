@@ -63,6 +63,7 @@ Já as variáveis de instante, devemos declará-las no início da classe. Com is
 Quando uma função se chama outra, elas  devem estar verticalmente próximas e a que chama deve ficar acima da que foi chamada.
 
 Exemplo:
+
     public String getUserNameById(Sting id){
         User user = getUserById(Sting id)
         return user.getName();
