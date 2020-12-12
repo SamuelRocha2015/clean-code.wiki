@@ -1,3 +1,76 @@
+# Nomes 
+
+## Use Nomes que Revelem seu Propósito
+
+Escolher bons nomes leva tempo, mas economiza mais, e troque os nomes quando encontrar melhores.
+O nome de uma variável deve dizer o porque ela existe, o que faz e como ela é usada.
+
+Exemplo:
+    int n; //número do contrato
+
+Se uma variável precisa de um comentário então ela não revela seu propósito.
+Escolher nomes que revelem o seus propósitos facilita a leitura e alteração do código.
+    
+Exemplo:
+    int conrtactNumber; 
+
+## Evite informações erradas
+
+Os desenvolvedores devem ter cuidado para não passar informações falsas ou confusas.
+Deve-se evitar o uso de palavras e abreviações que possam desviar do significado.
+
+Exemplo:
+    String pi;
+
+Seria melhor:
+    String productImage;
+
+## Faça distinções significativas
+
+Evite usar nomes sequenciais como por exemplo a1, a2. Essa é uma má prática e vai contra a seleção de nomes expressivos.
+Palavras comuns também são formas não expressivas como ProductInfo e ProductData, esse é um ótimo exemplo de nomes distintos que não dizem nada de diferente.
+
+O nome de uma variável jamais deve conter o nome variável ou o tipo a ela relacionado.
+
+Exemplo:
+    String nameString;
+
+Seria melhor:
+    String name;
+
+Será que `name` poderia ser um Integer? Se esse for o caso então estaria violando a regra de passar informações incorretas.
+
+## Use nomes pronunciáveis
+
+Use nomes de fácil entendimento e pronuncia, se for complicado de pronunciar certa palavra não a use.
+
+# Use nome passível de busca
+
+Nomes com uma letra possuem o problema de serem difíceis de localizar, o mesmo vale para letras comuns(a,b,c,e) e provavelmente aparecerá em todo o seu código.
+Nomes longos ganham vantagens sobre os curtos, pois são fáceis de localizá-los. O tamanho de um nome deve ser proporcional ao tamanho do escopo.
+
+## Evite codificações
+
+O desenvolvedor já tem que lidar com muita codificação e palavras-chave no seu dia a dia, então codificar informação é uma má prática que atrapalha a manutenção e entendimento do código. Esses nomes raramente são pronunciáveis e trazem uma sobrecarga mental desnecessária para a resolução do problema.
+
+## Interfaces e implementações
+
+Há casos específicos para codificação, se você tem uma interface, não tem a necessidade de codificação. 
+
+Exemplo:
+    public interface IUserService
+
+O `I` é uma informação desnecessária,não preciso informar que estou passando uma interface. 
+
+Seria melhor:
+    public interface UserService;
+
+Por tanto uma boa prática é a codificação da implementação da sua interface, e é de preferência chamá-la de UserServiceImp.
+
+## Evite mapeamento mental
+
+Os desenvolvedores não devem traduzir mentalmente os nomes que você escolheu. Seria muito difícil lembrar que o `r` minusculo representa uma url da sua aplicação ou significado de siglas, então a clareza é fundamental.
+
 ## Nomes de Classes
 
 Os nomes de classes e objetos devem ter nomes com substantivos como `Cliente`, `Conta` e `AnaliseEndreco`.
