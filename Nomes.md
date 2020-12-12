@@ -1,4 +1,4 @@
-# Nomes 
+# Nomes
 
 ## Use Nomes que Revelem seu Propósito
 
@@ -6,12 +6,14 @@ Escolher bons nomes leva tempo, mas economiza mais, e troque os nomes quando enc
 O nome de uma variável deve dizer o porque ela existe, o que faz e como ela é usada.
 
 Exemplo:
+
     int n; //número do contrato
 
 Se uma variável precisa de um comentário então ela não revela seu propósito.
 Escolher nomes que revelem o seus propósitos facilita a leitura e alteração do código.
     
 Exemplo:
+
     int conrtactNumber; 
 
 ## Evite informações erradas
@@ -20,9 +22,11 @@ Os desenvolvedores devem ter cuidado para não passar informações falsas ou co
 Deve-se evitar o uso de palavras e abreviações que possam desviar do significado.
 
 Exemplo:
+
     String pi;
 
-Seria melhor:
+Ou:
+
     String productImage;
 
 ## Faça distinções significativas
@@ -33,9 +37,11 @@ Palavras comuns também são formas não expressivas como ProductInfo e ProductD
 O nome de uma variável jamais deve conter o nome variável ou o tipo a ela relacionado.
 
 Exemplo:
+
     String nameString;
 
-Seria melhor:
+Ou:
+
     String name;
 
 Será que `name` poderia ser um Integer? Se esse for o caso então estaria violando a regra de passar informações incorretas.
@@ -58,18 +64,21 @@ O desenvolvedor já tem que lidar com muita codificação e palavras-chave no se
 Há casos específicos para codificação, se você tem uma interface, não tem a necessidade de codificação. 
 
 Exemplo:
+
     public interface IUserService
 
 O `I` é uma informação desnecessária,não preciso informar que estou passando uma interface. 
 
-Seria melhor:
+Ou:
+
     public interface UserService;
 
 Por tanto uma boa prática é a codificação da implementação da sua interface, e é de preferência chamá-la de UserServiceImp.
 
 ## Evite mapeamento mental
 
-Os desenvolvedores não devem traduzir mentalmente os nomes que você escolheu. Seria muito difícil lembrar que o `r` minusculo representa uma url da sua aplicação ou significado de siglas, então a clareza é fundamental.
+Os desenvolvedores não devem traduzir mentalmente os nomes que você escolheu. Seria muito difícil lembrar que o `r` minusculo representa uma url da sua aplicação ou significado de siglas,
+então a clareza é fundamental.
 
 ## Nomes de Classes
 
