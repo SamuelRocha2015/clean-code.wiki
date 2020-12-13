@@ -76,3 +76,73 @@ Exemplo:
 **Afinidade conceitual**
 
 É preciso levar em consideração a conversão de nomes usados para os métodos ou variáveis e suas tarefas básicas, se ocorrer afinidades nesses cenários, esses métodos ou variáveis precisam estar juntos.
+
+## Ordenação vertical
+
+Para facilitar a leitura, sempre que possível, um método de outro que depende dele. 
+Por exemplo, se dentro do método A, você chama o método B, idealmente, método B deve estar logo abaixo do método A. Isso facilita muito a leitura, pois o programador não vai ficar perdido procurando os métodos na classe.
+
+A regra é deixar os métodos de uma classe sempre perto, o método que chama em cima e o método chamado embaixo.
+
+## Formatação horizontal
+
+Qual deve ser o tamanho de uma linha de código? Quantos caracteres você deve colocar em uma linha?
+
+Não há uma regra muito específica, mas podemos seguir algumas ideias:
+
+- Não escreva uma linha que passe da metade da tela  (alguma IDEs criam uma linha na metade do seu monitor, não ultrapasse a linha). 
+- Escreva entre 80-120 caracteres
+
+## Alinhamento horizontal
+
+Observe o exemplo abaixo:
+
+    public class Customer {
+    
+        private     int                 id;
+        private     String              firstName;
+        private     String              lastName;
+        private     String              email;
+        private     String              phone;
+        private     String              code;
+        private     Account             account
+        private     List<Address>       addresses;
+        private     List<Document>      documents;
+    
+
+A ideia parece ser boa, mas na verdade esse alinhamento horizontal atrapalha a leitura, você passa a focar muito mais no nome dos atributos do que nos tipos, assim o programador vai ter que voltar para entender qual é o tipo de um determinado atributo.
+ 
+
+O ideal seria: 
+
+
+    public class Customer {
+    
+        private int id;
+        private String firstName;
+        private String lastName;
+        private String email;
+        private String phone;
+        private String code;
+        private Account account
+        private List<Address> addresses;
+        private List<Document> documents;
+    
+
+## Indentação
+
+Uma classe é uma hierarquia de instruções. 
+As linhas ficam dentro dos blocos de instrução (if, while, for...), os blocos ficam dentro dos métodos, os métodos ficam dentro da classe...
+
+Por isso, **SEMPRE** use a indentação para deixar visivel essa hierarquia e facilitar a vida do seu colega que vai ler esse código.
+
+**Mas eu vou usar TAB ou SPACE ?**
+Essa é um debate comum, o mais importante é **use a indentação que o seu time combinar**.
+
+## Regra de equipes
+
+Todo programador tem as suas regras de formatação. Mas se você está trabalhando em equipe **você deve seguir as regras da sua equipe**.
+
+Se há algo que você não concorda, converse com o time, mostre seu ponto de vista, explique, argumente, mas não seja o quebra regras. O projeto não pode ser codificado como por um bando de loucos, onde cada parte do código é de um jeito. 
+
+Se o código tem vários padrões, logo o código não tem padrão nenhum. 
