@@ -76,7 +76,7 @@ Quanto mais parâmetros você tem mais difícil fica...
 * A escrita dos seus testes 
 * Manter o método fazendo só uma coisa
 
-###Parâmetros de saída
+### Parâmetros de saída
 
 Parâmetros de saída devem ser evitados. Caso o método precise alterar o estado de algum objeto, faça alterar o estado do objeto que ela pertence.
 
