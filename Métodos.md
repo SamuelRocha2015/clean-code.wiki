@@ -76,6 +76,18 @@ Quanto mais parâmetros você tem mais difícil fica...
 * A escrita dos seus testes 
 * Manter o método fazendo só uma coisa
 
+###Parâmetros de saída
+
+Parâmetros de saída devem ser evitados. Caso o método precise alterar o estado de algum objeto, faça alterar o estado do objeto que ela pertence.
+
+Exemplo:
+
+    public void appendFooter(StringBuffer report)
+
+Isso é um interrupção do raciocínio e deve ser evitado, seria melhor:
+
+    report.appendFooter()
+
 ### Regras para parâmetros 
 
 **01:** Sempre que possível use variáveis locais dentro da função ao invés de recebê-las por parâmetros.
